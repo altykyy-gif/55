@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="google" content="notranslate">
+<meta name="robots" content="notranslate">
+<meta http-equiv="Content-Language" content="ar">
+<title>موقع حساب النسبة النهائية لطلبة الشهادة الثانوية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body translate="no" class="light">
+
+  <!-- زر تبديل الوضع -->
+  <button id="themeToggle" class="theme-toggle" title="تبديل الوضع الليلي/النهاري" aria-label="تبديل الوضع">
+    <svg id="iconSun" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 4.5a1 1 0 0 1-1-1v-1a1 1 0 1 1 2 0v1a1 1 0 0 1-1 1Zm0 17a1 1 0 0 1-1-1v-1a1 1 0 1 1 2 0v1a1 1 0 0 1-1 1ZM4.5 13h-1a1 1 0 1 1 0-2h1a1 1 0 1 1 0 2Zm17 0h-1a1 1 0 1 1 0-2h1a1 1 0 1 1 0 2ZM6.3 7.7a1 1 0 0 1-1.4 0l-.7-.7a1 1 0 1 1 1.4-1.4l.7.7a1 1 0 0 1 0 1.4Zm12.5 12.5a1 1 0 0 1-1.4 0l-.7-.7a1 1 0 1 1 1.4-1.4l.7.7a1 1 0 0 1 0 1.4ZM5.6 19.5a1 1 0 0 1-1.4-1.4l.7-.7a1 1 0 1 1 1.4 1.4l-.7.7Zm12.5-12.5a1 1 0 0 1-1.4-1.4l.7-.7a1 1 0 1 1 1.4 1.4l-.7.7ZM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/></svg>
+    <svg id="iconMoon" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M21.5 14.3A8.5 8.5 0 0 1 9.7 2.5a.75.75 0 0 0-.95-.9A10 10 0 1 0 22.4 15.2a.75.75 0 0 0-.9-.9Z"/></svg>
+  </button>
+
+  <!-- ================= الصفحة الرئيسية ================= -->
+  <section id="homeView" class="view active">
+    <div class="home-wrap">
+      <div class="photo-frame">
+        <img src="photo.jpg" alt="يحيى التيغي" class="profile-photo">
+      </div>
+      <h1 class="site-title">موقع حساب النسبة النهائية<br>لطلبة الشهادة الثانوية</h1>
+      <p class="site-subtitle">اختر القسم الدراسي لحساب نتيجتك بدقة وسهولة</p>
+
+      <div class="section-buttons">
+        <button class="section-btn btn-scientific" data-target="scientificView">
+          <span class="btn-icon">🧪</span>
+          <span>القسم العلمي</span>
+        </button>
+        <button class="section-btn btn-literary" data-target="literaryView">
+          <span class="btn-icon">📖</span>
+          <span>القسم الأدبي</span>
+        </button>
+      </div>
+
+      <footer class="home-footer">تصميم وتطوير: يحيى التيغي</footer>
+    </div>
+  </section>
+
+  <!-- ================= القسم العلمي ================= -->
+  <section id="scientificView" class="view">
+    <div class="page-wrap">
+      <header class="page-header">
+        <button class="back-btn" data-target="homeView">⟸ الرئيسية</button>
+        <h2 class="page-title">القسم العلمي</h2>
+        <div class="header-spacer"></div>
+      </header>
+
+      <div class="card name-card">
+        <label for="studentName" class="name-label">اسم الطالب <span class="optional">(اختياري)</span></label>
+        <input type="text" id="studentName" class="name-input" placeholder="اكتب اسمك هنا...">
+      </div>
+
+      <div id="subjectsContainer" class="subjects-container"></div>
+
+      <div id="summaryCard" class="card summary-card"></div>
+
+      <div class="actions-bar">
+        <button id="printBtn" class="action-btn primary-btn">🖼️ تصدير النتيجة كصورة للنشر</button>
+        <button id="clearBtn" class="action-btn danger-btn">🗑️ مسح البيانات</button>
+      </div>
+
+      <p class="hint-note">* لا يتم اعتبار الطالب ناجحًا في أي مادة إلا بتحقيق الشرطين: حصوله على 50% من درجة الامتحان، وحصوله على 50% من المجموع الكلي للمادة (الأعمال + الامتحان). في حال عدم تحقيق شرط الامتحان يظهر "له دور ثان" حتى وإن كان المجموع الظاهر للتوضيح فقط أعلى من النصف.</p>
+    </div>
+  </section>
+
+  <!-- ================= القسم الأدبي ================= -->
+  <section id="literaryView" class="view">
+    <div class="page-wrap">
+      <header class="page-header">
+        <button class="back-btn" data-target="homeView">⟸ الرئيسية</button>
+        <h2 class="page-title">القسم الأدبي</h2>
+        <div class="header-spacer"></div>
+      </header>
+      <div class="card coming-soon-card">
+        <div class="coming-soon-icon">🚧</div>
+        <h3>قريبًا...</h3>
+        <p>سيتم إضافة واجهة حساب نتيجة القسم الأدبي بنفس الجودة والمزايا الموجودة في القسم العلمي بعد تزويدنا بتفاصيل مواد ودرجات هذا القسم.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ورقة النتيجة للطباعة/التصدير ================= -->
+  <div id="printSheet" class="print-sheet">
+    <div class="ps-border">
+      <div class="ps-content">
+        <div class="ps-header">
+          <div class="ps-photo">
+            <img src="photo.jpg" alt="يحيى التيغي">
+          </div>
+          <div class="ps-titles">
+            <h1>موقع حساب النسبة النهائية</h1>
+            <h2>لطلبة الشهادة الثانوية</h2>
+            <h3 id="psSection">القسم العلمي</h3>
+          </div>
+        </div>
+
+        <div class="ps-student">
+          <span class="ps-student-label">اسم الطالب:</span>
+          <span id="psStudentName" class="ps-student-name">—</span>
+        </div>
+
+        <table class="ps-table">
+          <thead>
+            <tr>
+              <th>المادة</th>
+              <th>الأعمال</th>
+              <th>الامتحان</th>
+              <th>المجموع</th>
+              <th>النسبة</th>
+              <th>التقدير</th>
+              <th>النتيجة</th>
+            </tr>
+          </thead>
+          <tbody id="psTableBody"></tbody>
+        </table>
+
+        <div class="ps-summary">
+          <div class="ps-summary-box">
+            <span class="ps-sum-label">المجموع الكلي</span>
+            <span id="psTotal" class="ps-sum-value">0 / 1280</span>
+          </div>
+          <div class="ps-summary-box">
+            <span class="ps-sum-label">النسبة العامة</span>
+            <span id="psPercent" class="ps-sum-value">0%</span>
+          </div>
+          <div class="ps-summary-box">
+            <span class="ps-sum-label">التقدير</span>
+            <span id="psGrade" class="ps-sum-value">—</span>
+          </div>
+          <div class="ps-summary-box ps-result-box">
+            <span class="ps-sum-label">النتيجة النهائية</span>
+            <span id="psResult" class="ps-sum-value">—</span>
+          </div>
+        </div>
+
+        <p id="psRetakeNote" class="ps-retake-note"></p>
+
+        <div class="ps-footer">
+          <div class="ps-stamp">
+            <div class="ps-stamp-circle">
+              <svg viewBox="0 0 200 200" class="ps-stamp-svg">
+                <defs>
+                  <path id="stampCirclePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/>
+                </defs>
+                <circle cx="100" cy="100" r="92" class="stamp-ring-outer"/>
+                <circle cx="100" cy="100" r="64" class="stamp-ring-inner"/>
+                <text class="stamp-text-top">
+                  <textPath href="#stampCirclePath" startOffset="2%">★ موقع حساب النسبة النهائية ★ يحيى التيغي</textPath>
+                </text>
+                <text x="100" y="95" text-anchor="middle" class="stamp-center-text">معتمد</text>
+                <text x="100" y="120" text-anchor="middle" class="stamp-center-sub">إلكترونيًا</text>
+              </svg>
+            </div>
+          </div>
+          <div class="ps-barcode">
+            <svg id="psBarcode"></svg>
+          </div>
+          <div class="ps-datetime">
+            <span id="psDate"></span>
+            <span id="psTime"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
